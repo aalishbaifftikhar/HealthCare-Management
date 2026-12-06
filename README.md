@@ -47,7 +47,7 @@ Team project. I worked on the patient side:
 ## 📸 Screenshots
 
 ### 🏠 Homepage
-![Homepage](https://raw.githubusercontent.com/aalishbaifftikhar/Laravelproject/ebf000478f291c298da4c857023657bd46f6af00/Screenshot%202026-04-30%20130844.png)
+![Homepage](Screenshot%202026-04-30%20130844.png)
 
 ---
 
