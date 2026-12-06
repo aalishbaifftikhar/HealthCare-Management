@@ -26,23 +26,21 @@ A full-stack Healthcare Management System built using Laravel to manage patients
 
 ## 👨‍💻 My Role
 
-**Full Stack Developer**
+Team project. I worked on the patient side:
 
-- Developed frontend using Bootstrap & Tailwind CSS  
-- Built backend logic using Laravel  
-- Managed database integration with MySQL  
-- Worked on UI/UX improvements  
-- Collaborated in a team environment  
+- Home page and Learn More page
+- Doctor search by specialist and city
+- Appointment booking with a doctor availability check
+- Profile update, password change and settings
+- Logout and account deletion  
 
 ---
 
 ## 📂 Project Links
 
-- 🔗 GitHub Repository:  
-  https://github.com/aalishbaifftikhar/Laravelproject  
+- 🔗 GitHub Repository: https://github.com/aalishbaifftikhar/HealthCare-Management
 
-- 🎥 Project Demo:  
-  (https://drive.google.com/file/d/1ZK6EXV6CuEnNhQWvKzz2Jlo8ySU3eI5S/view?usp=drive_link)
+- 🎥 Project Demo: [Watch the demo video](https://drive.google.com/file/d/1ZK6EXV6CuEnNhQWvKzz2Jlo8ySU3eI5S/view?usp=drive_link)
 
 ---
 
@@ -58,11 +56,8 @@ A full-stack Healthcare Management System built using Laravel to manage patients
 Follow these steps to run the project locally:
 
 ```bash
-# Clone the repository
-git clone https://github.com/aalishbaifftikhar/Laravelproject.git
-
-# Navigate into the project folder
-cd Laravelproject
+git clone https://github.com/aalishbaifftikhar/HealthCare-Management.git
+cd HealthCare-Management
 
 # Install dependencies
 composer install
